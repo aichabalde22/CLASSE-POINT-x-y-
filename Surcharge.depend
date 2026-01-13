@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1768266284 source:c:\users\aissa\onedrive\bureau\surcharge\surcharge\main.cpp
+	<iostream>
+	"surcharge.hpp"
+
+1768266271 c:\users\aissa\onedrive\bureau\surcharge\surcharge\surcharge.hpp
+	<string>
+	<ostream>
+	<istream>
+
+1768266284 source:c:\users\aissa\onedrive\bureau\surcharge\surcharge\surcharge.cpp
+	<iostream>
+	"surcharge.hpp"
+
